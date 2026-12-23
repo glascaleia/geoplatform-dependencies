@@ -214,11 +214,11 @@
     </dependencyManagement>
 
     <properties>
-        <spring-version>7.1.0</spring-version>
-        <spring-security-version>7.2.0</spring-security-version>
-        <spring-batch.version>6.1.0</spring-batch.version>
-        <springdoc-openapi.version>3.2.1</springdoc-openapi.version>
-        <spring-boot.version>4.2.0</spring-boot.version>
+        <spring-version>7.1.1</spring-version>
+        <spring-security-version>7.2.1</spring-security-version>
+        <spring-batch.version>6.1.1</spring-batch.version>
+        <springdoc-openapi.version>3.3.0</springdoc-openapi.version>
+        <spring-boot.version>4.2.1</spring-boot.version>
     </properties>
 
 </project>

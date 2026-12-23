@@ -25,11 +25,11 @@ repositories {
 }
 
 ext {
-    springVersion = "7.1.0";
-    springSecurityVersion = "7.2.0";
-    springBatchVersion = "6.1.0";
-    springOpenApiVersion = "3.2.1";
-    springBootVersion = "4.2.0";
+    springVersion = "7.1.1";
+    springSecurityVersion = "7.2.1";
+    springBatchVersion = "6.1.1";
+    springOpenApiVersion = "3.3.0";
+    springBootVersion = "4.2.1";
 }
 
 dependencyManagement {
